@@ -1,0 +1,17 @@
+{
+  "name": "CommuteX – Delhi NCR",
+  "short_name": "CommuteX",
+  "description": "Metro, traffic and cabs for Delhi NCR. Smart alarms, live traffic, offline support.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080D14",
+  "theme_color": "#080D14",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "categories": ["travel", "navigation", "utilities"],
+  "screenshots": [],
+  "lang": "en-IN"
+}

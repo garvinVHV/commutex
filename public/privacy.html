@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0E1620">
+<title>Privacy – CommuteX</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#080D14;--tx:#F1EFE8;--mu:#8D9BAF;--ok:#46D69B;--warn:#FFB347;--late:#FF5D4F;--sky:#7CC4FF;--grad:linear-gradient(115deg,#F5C518,#E0489E 52%,#2D7BF0);--glass:rgba(14,21,32,.72);--hair:rgba(255,255,255,.08);--hair2:rgba(255,255,255,.18);--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%;color:var(--tx);font:16px/1.65 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:radial-gradient(60% 50% at 20% 10%,#14233a,transparent),radial-gradient(50% 50% at 90% 90%,#2a1233,transparent),var(--ink)}
+body{max-width:760px;margin:0 auto;padding:40px 24px 80px}
+header{margin-bottom:48px}
+.logo-row{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.logo{display:flex;flex-direction:column;gap:4px;width:30px}.logo i{height:5px;border-radius:4px;box-shadow:0 0 10px currentColor}
+.logo i:nth-child(1){background:#F5C518;color:#F5C518}.logo i:nth-child(2){background:#2D7BF0;color:#2D7BF0}.logo i:nth-child(3){background:#E0489E;color:#E0489E}
+h1{font:800 28px/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em;background:linear-gradient(100deg,#fff,#BFE0FF 45%,#F6B6DD);-webkit-background-clip:text;background-clip:text;color:transparent}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--sky);font-weight:600;font-size:14px;text-decoration:none;margin-bottom:28px;opacity:.8}
+.back:hover{opacity:1}
+.sub{color:var(--mu);font-size:14px;margin-top:4px}
+h2{font:700 20px 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;margin:36px 0 10px}
+p{color:rgba(241,239,232,.85);margin-bottom:12px;font-size:15px}
+ul{padding-left:20px;margin-bottom:12px}li{margin-bottom:6px;color:rgba(241,239,232,.8);font-size:15px}
+.card{padding:20px 22px;border-radius:20px;border:1px solid var(--hair);background:rgba(255,255,255,.04);margin-bottom:16px}
+.card.warn{border-color:rgba(255,179,71,.35);background:rgba(255,179,71,.07)}
+.card.ok{border-color:rgba(70,214,155,.35);background:rgba(70,214,155,.06)}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.tag.g{background:rgba(70,214,155,.2);color:var(--ok)}.tag.y{background:rgba(255,179,71,.2);color:var(--warn)}.tag.r{background:rgba(255,93,79,.2);color:var(--late)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:14px;border:1px solid var(--hair2);background:rgba(255,255,255,.06);color:var(--tx);font:600 14px Figtree;cursor:pointer;transition:all .25s var(--ease);text-decoration:none;margin-right:10px;margin-top:6px}
+.btn:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.btn.danger{border-color:rgba(255,93,79,.5);color:var(--late);background:rgba(255,93,79,.08)}
+.btn.danger:hover{background:rgba(255,93,79,.2)}
+.btn.primary{border:0;background:var(--grad);color:#080D14;box-shadow:0 10px 24px -8px rgba(224,72,158,.7)}
+#status{margin-top:14px;font-size:14px;color:var(--mu);min-height:1.4em}
+code{font-family:monospace;font-size:13px;background:rgba(255,255,255,.08);padding:2px 7px;border-radius:6px}
+hr{border:0;border-top:1px solid var(--hair);margin:36px 0}
+</style>
+</head>
+<body>
+<header>
+  <a href="/" class="back">← Back to CommuteX</a>
+  <div class="logo-row">
+    <div class="logo"><i></i><i></i><i></i></div>
+    <h1>Privacy</h1>
+  </div>
+  <div class="sub">Last updated November 2026</div>
+</header>
+
+<div class="card ok">
+  <span class="tag g">Short version</span>
+  <p style="margin:0">CommuteX does not store your chat messages or GPS coordinates. Everything that identifies you stays in <strong>your browser</strong>. You can download or delete it all with one click below.</p>
+</div>
+
+<h2>What is stored on the server</h2>
+
+<div class="card">
+  <span class="tag g">Stored</span>
+  <ul>
+    <li><strong>Trip records</strong> – place names only (<em>e.g. "Hauz Khas → Noida Sector 18"</em>), deadline in minutes. No chat text. No GPS coordinates.</li>
+    <li><strong>Alarms</strong> – title, event time, ring time, optional destination name. Only the alarms you created in <em>this browser</em> are linked to your device. If you consented to smart re-check, the origin &amp; destination coordinates of that specific alarm are also stored so the route can be re-verified.</li>
+    <li><strong>Push subscription</strong> – the browser-generated endpoint URL that lets the server ring your phone when the tab is closed. No personal information.</li>
+    <li><strong>Saved places</strong> – labels like "Home" or "College" with their coordinates, linked to your browser ID.</li>
+    <li><strong>Price calibration reports</strong> – the ride kind, distance, duration and price you reported. No identity attached.</li>
+    <li><strong>Geocache</strong> – place names → coordinates, shared across all users to reduce Nominatim calls.</li>
+    <li><strong>VAPID keys</strong> – one server-side key pair for push encryption. Not personal data.</li>
+  </ul>
+</div>
+
+<div class="card warn">
+  <span class="tag y">Not stored</span>
+  <ul>
+    <li>Chat text – messages are processed and discarded; they are not logged.</li>
+    <li>Your GPS location – coordinates are sent for route planning and geocoding only; they are never persisted.</li>
+    <li>Name, email, phone number, payment data.</li>
+    <li>Cookies (the app uses a random ID stored in <code>localStorage</code>).</li>
+  </ul>
+</div>
+
+<h2>Third-party services</h2>
+<ul>
+  <li><strong>OpenStreetMap / Nominatim</strong> – place-name lookups. <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" style="color:var(--sky)">OSM Privacy Policy</a>.</li>
+  <li><strong>Open-Meteo</strong> – weather &amp; air quality. No account required. <a href="https://open-meteo.com/en/terms" style="color:var(--sky)">Terms</a>.</li>
+  <li><strong>TomTom</strong> (optional) – live traffic. Only your origin/destination coordinates are sent if <code>TOMTOM_KEY</code> is configured by the operator.</li>
+  <li><strong>OpenAI / Gemini</strong> – your message text is sent to the AI model to parse intent. Place names and group size from previous turns are included; raw GPS coordinates, device IDs and chat history are not. See <a href="https://openai.com/policies/privacy-policy" style="color:var(--sky)">OpenAI Privacy Policy</a> or <a href="https://ai.google.dev/gemini-api/terms" style="color:var(--sky)">Google Gemini Terms</a>.</li>
+  <li><strong>Google Fonts, Leaflet (unpkg)</strong> – loaded from CDN. Standard browser request (IP address visible to CDN).</li>
+</ul>
+
+<h2>Your browser ID</h2>
+<p>A random UUID is created the first time you open CommuteX and stored in <code>localStorage</code> under the key <code>cxdev</code>. It is sent in the <code>x-device</code> header on every API call. This is the only link between your alarms/places and the server. Clearing site data in your browser resets it, and all previous data becomes unreachable (but stays in the database until deleted).</p>
+
+<h2>Hosting &amp; data retention</h2>
+<p>CommuteX is self-hosted. The operator who deployed this instance controls data retention. If you are running your own instance, the SQLite database accumulates data indefinitely. See the deploy guide for backup and pruning guidance.</p>
+
+<hr>
+<h2>Your data controls</h2>
+
+<button class="btn primary" id="dlBtn">⬇ Download my data (JSON)</button>
+<button class="btn danger" id="delBtn">🗑 Delete my data</button>
+<div id="status"></div>
+
+<script>
+const DEV = (() => { try { let d = localStorage.getItem('cxdev'); if (!d) { d = crypto.randomUUID?.() || String(Math.random()).slice(2)+Date.now(); localStorage.setItem('cxdev',d); } return d; } catch { return 'anon'; } })();
+const hdr = { 'x-device': DEV, 'Content-Type': 'application/json' };
+const st = document.getElementById('status');
+document.getElementById('dlBtn').onclick = async () => {
+  st.textContent = 'Fetching…';
+  try {
+    const r = await fetch('/api/my-data', { headers: hdr });
+    const data = await r.json();
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'commutex-my-data.json'; a.click();
+    st.textContent = 'Download started. The file contains your alarms, saved places, recurring alarms and push endpoint.';
+  } catch (e) { st.textContent = 'Error: ' + e.message; }
+};
+document.getElementById('delBtn').onclick = async () => {
+  if (!confirm('Delete all your alarms, saved places and push subscriptions from this browser? This cannot be undone.')) return;
+  st.textContent = 'Deleting…';
+  try {
+    await fetch('/api/my-data', { method: 'DELETE', headers: hdr });
+    localStorage.removeItem('cxdev');
+    st.textContent = '✓ All your data has been deleted and your browser ID has been reset. Future visits start fresh.';
+  } catch (e) { st.textContent = 'Error: ' + e.message; }
+};
+</script>
+</body></html>

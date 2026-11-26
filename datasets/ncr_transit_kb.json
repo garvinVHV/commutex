@@ -1,0 +1,258 @@
+[
+  {
+    "id": "dmrc_fares",
+    "topic": "DMRC Metro Fares & Smart Card NCMC Discounts",
+    "tags": [
+      "fare",
+      "price",
+      "ticket",
+      "cost",
+      "smart card",
+      "ncmc",
+      "discount",
+      "off-peak",
+      "dmrc",
+      "whatsapp",
+      "qr"
+    ],
+    "text": "DMRC metro fare slabs (Mon-Sat): 0-2 km ₹11, 2-5 km ₹21, 5-12 km ₹32, 12-21 km ₹43, 21-32 km ₹54, above 32 km ₹64. Sundays & national holidays have discounted slabs (max ~₹54). Smart Card and NCMC (National Common Mobility Card) users get a 10% discount on every ride, plus an additional 10% off-peak discount when entering before 8:00 AM, between 12:00 PM-5:00 PM, or after 9:00 PM (effective ~19% off). QR tickets can be booked via DMRC WhatsApp bot (+91 9650855800) by sending 'Hi', or via DMRC Momentum 2.0 / Paytm / Uber."
+  },
+  {
+    "id": "nmrc_aqua_fares",
+    "topic": "NMRC Aqua Line (Noida - Greater Noida) Fares & Walkway",
+    "tags": [
+      "aqua",
+      "nmrc",
+      "noida",
+      "greater noida",
+      "sector 51",
+      "sector 52",
+      "pari chowk",
+      "knowledge park",
+      "walkway",
+      "bennett"
+    ],
+    "text": "NMRC Aqua Line connects Noida Sector 51 to Depot Station (Greater Noida) via Sector 76, Sector 101, NSEZ, Knowledge Park II, and Pari Chowk. Separate ticketing from DMRC (Smart Card/QR on NMRC WhatsApp +91 9599030188; NCMC cards work across both). Transfer between Blue Line (Noida Sector 52) and Aqua Line (Noida Sector 51) requires exiting paid area and using the ~300m dedicated walkway (about 8 min walk or free e-rickshaw shuttle)."
+  },
+  {
+    "id": "airport_express",
+    "topic": "Airport Express Line (Orange Line) & IGI Airport Connectivity",
+    "tags": [
+      "airport",
+      "igi",
+      "t3",
+      "t1",
+      "terminal",
+      "orange",
+      "aerocity",
+      "new delhi",
+      "dhaula kuan",
+      "skywalk",
+      "flight",
+      "luggage"
+    ],
+    "text": "Airport Express (Orange Line) runs high-speed trains (up to 120 km/h) from New Delhi Railway Station to Dwarka Sector 21 via Shivaji Stadium, Dhaula Kuan, Delhi Aerocity, and IGI Airport T3 (about 19-22 min New Delhi to T3, fare ~₹60). Terminal 1 is served directly by Magenta Line (Terminal 1 IGI Airport station). Dhaula Kuan (Orange) connects to Durgabai Deshmukh South Campus (Pink) via a 1.2 km air-conditioned skywalk with travellators (~10 min)."
+  },
+  {
+    "id": "rapid_metro",
+    "topic": "Gurugram Rapid Metro & Cyber City Connectivity",
+    "tags": [
+      "rapid",
+      "gurugram",
+      "gurgaon",
+      "cyber city",
+      "cyber hub",
+      "sikanderpur",
+      "dlf",
+      "phase 2",
+      "phase 3",
+      "sector 55"
+    ],
+    "text": "Gurugram Rapid Metro links Sikanderpur (Yellow Line interchange) to DLF Phase 2, Belvedere Towers, Cyber City (Cyber Hub), Moulsari Avenue, DLF Phase 3, and Sector 55-56. DMRC Smart Cards and tokens work seamlessly at Sikanderpur interchange."
+  },
+  {
+    "id": "timings_last_metro",
+    "topic": "Delhi Metro First & Last Train Timings and Frequency",
+    "tags": [
+      "timing",
+      "timings",
+      "first",
+      "last",
+      "night",
+      "late",
+      "open",
+      "close",
+      "hours",
+      "frequency",
+      "peak",
+      "sunday"
+    ],
+    "text": "Most DMRC lines start around 5:30 AM-6:00 AM (Airport Express from ~4:45 AM) and last trains depart terminal stations around 11:00 PM-11:30 PM. On Sundays, several lines start around 6:00 AM-7:00 AM. Peak hours are 8:00-11:00 AM and 5:00-9:00 PM (trains every 2.5-4 min on Yellow/Blue); off-peak frequency is 5-8 min. Always leave a 20-30 min buffer before 11:00 PM if your trip involves an interchange."
+  },
+  {
+    "id": "womens_coach_safety",
+    "topic": "Women's Coach, Commuter Safety & Emergency Helplines",
+    "tags": [
+      "women",
+      "woman",
+      "ladies",
+      "coach",
+      "safety",
+      "safe",
+      "helpline",
+      "cisf",
+      "emergency",
+      "night",
+      "police",
+      "155370",
+      "155656",
+      "112"
+    ],
+    "text": "On every Delhi Metro train, the FIRST coach in the moving direction of the train is strictly reserved for women (clearly marked with pink signage on platforms). Men entering the women's coach face fines. Emergency helplines: DMRC 24x7 Helpline 155370, CISF Metro Security Helpline 155656, National Emergency 112, Women Helpline 1091. For late-night commutes (after 10 PM), prefer direct cabs or minimal-interchange routes and use CommuteX's Share Live ETA feature."
+  },
+  {
+    "id": "major_interchanges",
+    "topic": "Major Delhi Metro Interchange Hubs & Transfer Tips",
+    "tags": [
+      "interchange",
+      "transfer",
+      "change",
+      "rajiv chowk",
+      "kashmere gate",
+      "hauz khas",
+      "kalkaji",
+      "botanical garden",
+      "mandi house",
+      "ina",
+      "lajpat nagar",
+      "central secretariat",
+      "janakpuri"
+    ],
+    "text": "Key DMRC interchanges: Rajiv Chowk (Yellow-Blue, very crowded at peak), Kashmere Gate (Yellow-Red-Violet, 3-line hub), Hauz Khas (Yellow-Magenta, deep underground escalator transfer ~5-6 min), Kalkaji Mandir (Magenta-Violet), Botanical Garden (Blue-Magenta), Mandi House (Blue-Violet), Central Secretariat (Yellow-Violet), INA (Yellow-Pink), Lajpat Nagar (Violet-Pink), Janakpuri West (Blue-Magenta), Rajouri Garden (Blue-Pink), Sikanderpur (Yellow-Rapid), Mayur Vihar-I (Blue-Pink), Anand Vihar & Karkarduma (Blue Branch-Pink)."
+  },
+  {
+    "id": "luggage_accessibility_rules",
+    "topic": "Baggage Limits, Accessibility & Metro Etiquette",
+    "tags": [
+      "luggage",
+      "bag",
+      "baggage",
+      "weight",
+      "wheelchair",
+      "lift",
+      "elevator",
+      "rules",
+      "food",
+      "alcohol",
+      "pets"
+    ],
+    "text": "DMRC allows luggage up to 25 kg per passenger (up to 32 kg on Airport Express) fitting through X-ray scanners. All stations have elevators, tactile paths, and wheelchair assistance (call station control or CISF). Eating, drinking, sitting on the floor, loud music without earphones, and carrying flammable items are prohibited inside trains."
+  },
+  {
+    "id": "universities_colleges",
+    "topic": "Delhi NCR Universities & Nearest Metro Stations",
+    "tags": [
+      "university",
+      "college",
+      "amity",
+      "bennett",
+      "du",
+      "north campus",
+      "south campus",
+      "iit",
+      "jnu",
+      "dtu",
+      "nsut",
+      "iiit",
+      "jamia",
+      "shiv nadar",
+      "galgotias",
+      "sharda"
+    ],
+    "text": "Major NCR campuses and nearest metro stations: Amity University Noida (Sec 125) -> Botanical Garden or Okhla Bird Sanctuary (Magenta/Blue) + 10-15 min auto; Bennett University (Greater Noida) -> Pari Chowk / Depot Station (Aqua) + auto/cab; IIT Delhi -> IIT / Hauz Khas (Magenta/Yellow); JNU -> Munirka (Magenta); DU North Campus -> Vishwavidyalaya (Yellow); DU South Campus -> Durgabai Deshmukh South Campus (Pink); DTU -> Rithala/Samaypur Badli; NSUT -> Dwarka Mor/Dwarka (Blue); IIIT Delhi -> Govindpuri/Kalkaji Mandir (Violet/Magenta); Knowledge Park colleges (Sharda/GL Bajaj/NIET) -> Knowledge Park II (Aqua)."
+  },
+  {
+    "id": "tech_parks_hubs",
+    "topic": "Delhi NCR Tech Parks, Corporate Hubs & Malls",
+    "tags": [
+      "office",
+      "tech park",
+      "cyber hub",
+      "worldmark",
+      "skymark",
+      "logix",
+      "nehru place",
+      "connaught",
+      "cp",
+      "saket",
+      "select citywalk",
+      "ambience",
+      "mall",
+      "sector 62",
+      "sector 18",
+      "sector 101"
+    ],
+    "text": "Key business & shopping hubs: DLF Cyber Hub / Cyber City -> Cyber City (Rapid Metro) or Sikanderpur (Yellow); Worldmark Sector 65 Gurugram -> Huda City Centre / Sector 55-56 + cab; Skymark One (Sec 98 Noida) -> Botanical Garden or Noida Sec 101 + auto/cab; Noida Sec 62 IT Hub -> Noida Sector 62 / Electronic City (Blue); Sector 18 & DLF Mall of India -> Noida Sector 18 (Blue); Logix City Centre / Superplex -> Noida City Centre (Blue); Select Citywalk Saket -> Saket / Malviya Nagar (Yellow); Connaught Place -> Rajiv Chowk (Yellow/Blue) or Janpath (Violet); Nehru Place -> Nehru Place (Violet); Sarojini Nagar -> Sarojini Nagar (Pink); Lajpat Nagar -> Lajpat Nagar (Violet/Pink); Ambience Mall Gurugram -> Moulsari Avenue (Rapid Metro)."
+  },
+  {
+    "id": "hospitals_stations",
+    "topic": "Major Hospitals, Railway Stations & ISBTs",
+    "tags": [
+      "hospital",
+      "aiims",
+      "safdarjung",
+      "medanta",
+      "fortis",
+      "apollo",
+      "railway",
+      "train",
+      "ndls",
+      "new delhi",
+      "old delhi",
+      "nizamuddin",
+      "isbt",
+      "anand vihar",
+      "kashmere gate"
+    ],
+    "text": "Hospitals & transport hubs: AIIMS & Safdarjung Hospital -> AIIMS (Yellow Line, Gate 1/2); Medanta Gurugram -> Huda City Centre (Yellow) + 15 min cab; New Delhi Railway Station (NDLS) -> New Delhi (Yellow & Airport Express); Old Delhi Railway Station -> Chandni Chowk (Yellow); Anand Vihar Terminal & ISBT -> Anand Vihar (Blue Branch & Pink); Kashmere Gate ISBT -> Kashmere Gate (Yellow/Red/Violet)."
+  },
+  {
+    "id": "cabs_autos_surge",
+    "topic": "NCR Cabs, Autos, E-Rickshaws, Bike Taxis & Surge Tips",
+    "tags": [
+      "cab",
+      "uber",
+      "ola",
+      "rapido",
+      "auto",
+      "erickshaw",
+      "e-rickshaw",
+      "bike",
+      "surge",
+      "rain",
+      "aqi",
+      "traffic",
+      "group",
+      "passengers"
+    ],
+    "text": "Last-mile options in Delhi NCR: E-rickshaws (₹10-₹30 shared or short hops up to 4 km, seats 4), Autos (seats up to 3, good for 1-5 km), Bike taxis like Rapido/Uber Moto (1 rider only — never offered for groups, fastest in heavy traffic up to ~20-30 km), Cabs/Ubers (seats 4, best for groups, heavy luggage, or late-night safety). Surge rises during peak hours (8-11 AM, 5-9 PM), rain (+25-30%), late night (10 PM-5 AM), and major festivals (Diwali, New Year's Eve, Holi). CommuteX calibrates estimates via user 'I paid' reports."
+  },
+  {
+    "id": "multilingual_editing",
+    "topic": "CommuteX Chatbot Capabilities & Follow-up Editing",
+    "tags": [
+      "chat",
+      "edit",
+      "modify",
+      "follow up",
+      "hindi",
+      "punjabi",
+      "language",
+      "alarm",
+      "timetable",
+      "help",
+      "commutex"
+    ],
+    "text": "CommuteX supports continuous multi-turn editing: after planning any route, users can say 'make it fastest', 'switch to cheapest', 'safest route', 'reach by 7pm', 'no deadline', 'with 2 friends', 'add 1 more person', 'just me', 'change destination to X', 'start from Y instead', 'swap'/'return trip', or ask follow-up questions in any of 11 Indian languages (English, Hindi, Punjabi, Marathi, Gujarati, Bengali, Tamil, Telugu, Kannada, Malayalam, Urdu) and ask the assistant to shorten, expand, translate, or refine its previous answers."
+  }
+]

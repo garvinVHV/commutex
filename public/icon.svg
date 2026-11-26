@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1118"/>
+      <stop offset="100%" stop-color="#111926"/>
+    </linearGradient>
+    <linearGradient id="hubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7CC4FF"/>
+      <stop offset="50%" stop-color="#B87AFF"/>
+      <stop offset="100%" stop-color="#E0489E"/>
+    </linearGradient>
+    <linearGradient id="xGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7CC4FF"/>
+      <stop offset="100%" stop-color="#E0489E"/>
+    </linearGradient>
+    <filter id="glow1" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow2" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="12" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect width="512" height="512" rx="110" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle grid dots -->
+  <g opacity="0.06" fill="#fff">
+    <circle cx="128" cy="128" r="3"/><circle cx="256" cy="128" r="3"/><circle cx="384" cy="128" r="3"/>
+    <circle cx="128" cy="256" r="3"/><circle cx="384" cy="256" r="3"/>
+    <circle cx="128" cy="384" r="3"/><circle cx="256" cy="384" r="3"/><circle cx="384" cy="384" r="3"/>
+  </g>
+
+  <!-- Route line 1: Yellow metro line (top-left → bottom-right diagonal) -->
+  <line x1="68" y1="90" x2="444" y2="422" stroke="#F5C518" stroke-width="34" stroke-linecap="round" filter="url(#glow1)" opacity="0.95"/>
+  
+  <!-- Route line 2: Blue metro line (horizontal, slightly offset) -->
+  <line x1="58" y1="256" x2="454" y2="256" stroke="#2D7BF0" stroke-width="34" stroke-linecap="round" filter="url(#glow1)" opacity="0.95"/>
+  
+  <!-- Route line 3: Pink metro line (bottom-left → top-right diagonal) -->
+  <line x1="68" y1="422" x2="444" y2="90" stroke="#E0489E" stroke-width="34" stroke-linecap="round" filter="url(#glow1)" opacity="0.95"/>
+
+  <!-- Route line 4: Teal accent (vertical) -->
+  <line x1="256" y1="58" x2="256" y2="454" stroke="#65C2B7" stroke-width="20" stroke-linecap="round" opacity="0.7" filter="url(#glow1)"/>
+
+  <!-- Station stop dots at line ends/intersections -->
+  <circle cx="68" cy="90" r="14" fill="#F5C518" opacity="0.9"/>
+  <circle cx="444" cy="422" r="14" fill="#F5C518" opacity="0.9"/>
+  <circle cx="58" cy="256" r="14" fill="#2D7BF0" opacity="0.9"/>
+  <circle cx="454" cy="256" r="14" fill="#2D7BF0" opacity="0.9"/>
+  <circle cx="68" cy="422" r="14" fill="#E0489E" opacity="0.9"/>
+  <circle cx="444" cy="90" r="14" fill="#E0489E" opacity="0.9"/>
+
+  <!-- Central interchange node — outer glow ring -->
+  <circle cx="256" cy="256" r="72" fill="none" stroke="url(#hubGrad)" stroke-width="3" opacity="0.5" filter="url(#glow2)"/>
+  
+  <!-- Central interchange node — dark mask -->
+  <circle cx="256" cy="256" r="62" fill="#0A1118"/>
+  
+  <!-- X letterform inside the circle -->
+  <!-- Left arm of X -->
+  <line x1="208" y1="208" x2="304" y2="304" stroke="url(#xGrad)" stroke-width="22" stroke-linecap="round"/>
+  <!-- Right arm of X -->
+  <line x1="304" y1="208" x2="208" y2="304" stroke="url(#xGrad)" stroke-width="22" stroke-linecap="round"/>
+  
+  <!-- Center dot -->
+  <circle cx="256" cy="256" r="10" fill="url(#hubGrad)" filter="url(#glow2)"/>
+</svg>

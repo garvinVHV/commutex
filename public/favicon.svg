@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1620"/>
+      <stop offset="100%" stop-color="#161E2E"/>
+    </linearGradient>
+    <linearGradient id="gx" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7CC4FF"/>
+      <stop offset="100%" stop-color="#E0489E"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Dark rounded square bg -->
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- Center hub circle -->
+  <circle cx="32" cy="32" r="6" fill="url(#gx)" filter="url(#glow)"/>
+  <!-- Route line 1: Yellow (diagonal TL→BR) -->
+  <line x1="10" y1="12" x2="54" y2="52" stroke="#F5C518" stroke-width="4.5" stroke-linecap="round" filter="url(#glow)" opacity="0.9"/>
+  <!-- Route line 2: Blue (horizontal L→R) -->
+  <line x1="8" y1="32" x2="56" y2="32" stroke="#2D7BF0" stroke-width="4.5" stroke-linecap="round" filter="url(#glow)" opacity="0.9"/>
+  <!-- Route line 3: Pink (diagonal BL→TR) -->
+  <line x1="10" y1="52" x2="54" y2="12" stroke="#E0489E" stroke-width="4.5" stroke-linecap="round" filter="url(#glow)" opacity="0.9"/>
+  <!-- Center node (on top) -->
+  <circle cx="32" cy="32" r="7" fill="#0E1620"/>
+  <circle cx="32" cy="32" r="4.5" fill="url(#gx)"/>
+</svg>
